@@ -91,17 +91,20 @@ streamlit run log_app.py
 ├── log_app.py
 ├── README.md
 
+---
+
 ### Tech Stack
 
-*Python
+**Python**
 
-*NumPy
+**NumPy**
 
-*Scikit-learn
+**Scikit-learn**
 
-*Joblib
+**Joblib**
 
-*Streamlit
+**Streamlit**
+
 ---
 ### Key Insights
 
@@ -111,6 +114,8 @@ Feature scaling is essential for stable convergence
 
 Probability outputs improve interpretability in healthcare use cases
 
+---
+
 ### Limitations
 
 No hyperparameter tuning applied
@@ -118,6 +123,7 @@ No hyperparameter tuning applied
 Assumes clean and complete input data
 
 Not validated on external datasets
+---
 
 ### Future Improvements
 
@@ -129,9 +135,13 @@ Model comparison (Random Forest, XGBoost)
 
 Cloud deployment (Docker / AWS / GCP)
 
+---
+
 ### Reproducibility
 
 All preprocessing steps and trained artifacts are included, enabling consistent results across environments.
+
+---
 
 ### Author
 
